@@ -298,11 +298,11 @@ Emails are sent asynchronously and will fail silently if not configured.
 
 # Contributors
 
+- Jeevani Yalamanchilli
 - Gogineni Gouthami
 - Namitha Sai Kolli
 - Surapaneni Aasritha Sri Varshini
 - Ravipati Vishnu Tejaswini
-- Jeevani Yalamanchilli
 - Maramganty Mayukha
 
 ---
